@@ -1,7 +1,7 @@
 Welcome to the OpenRA Red Alert2 Yuri's Revenge mod wiki!
 
 ## Install Ra2 Mod
-OpenRA Red Alert2 Yuri's Revenge mod required OpenRA Red Alert2`049ed08`, please install OpenRA Red Alert2 first  
+OpenRA Red Alert2 Yuri's Revenge mod required OpenRA Red Alert2`release-20180307`, please install OpenRA Red Alert2 first  
 You can check https://github.com/OpenRA/ra2/wiki for more information
 
 ## Install
