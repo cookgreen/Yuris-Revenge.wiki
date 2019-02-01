@@ -14,4 +14,5 @@ Run "make.cmd" and type "all" in the terminal
 
 ## Development Manual
 [Code Snippets](/cookgreen/yr/wiki/Code-Snippets)  
-[Add a new tileset](/cookgreen/yr/wiki/Add-New-Tileset)
+[Add a new tileset](/cookgreen/yr/wiki/Add-New-Tileset)  
+[Position Convert](/cookgreen/yr/wiki/pos-convert)  
