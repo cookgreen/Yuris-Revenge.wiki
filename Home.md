@@ -1,6 +1,6 @@
 Welcome to the OpenRA Red Alert2 Yuri's Revenge mod wiki!
 
-## Require Environment
+## Environment
 **Windows**  
 Visual Studio 2015  
 (or MSBuild 2015)  
@@ -8,7 +8,12 @@ Visual Studio 2015
 **Linux**  
 Mono for Linux
 
-## Automatically Build
+## Build
+### Automatically Build  
 Run "make.cmd" and type "all" in the terminal
 
-## Manually Build
+### Manually Build  
+
+## Development Manual
+[Code Snippets](/cookgreen/yr/wiki/Code-Snippets)  
+[Add a new tileset](/cookgreen/yr/wiki/Add-New-Tileset)
