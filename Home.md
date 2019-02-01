@@ -12,8 +12,6 @@ Mono for Linux
 ### Automatically Build  
 Run "make.cmd" and type "all" in the terminal
 
-### Manually Build  
-
 ## Development Manual
 [Code Snippets](/cookgreen/yr/wiki/Code-Snippets)  
 [Add a new tileset](/cookgreen/yr/wiki/Add-New-Tileset)
