@@ -16,3 +16,4 @@ Run "make.cmd" and type "all" in the terminal
 [Code Snippets](/cookgreen/yr/wiki/Code-Snippets)  
 [Add a new tileset](/cookgreen/yr/wiki/Add-New-Tileset)  
 [Useful Convert](/cookgreen/yr/wiki/Useful-Convert)  
+['How to' series](/cookgreen/yr/wiki/How-to-series) 
