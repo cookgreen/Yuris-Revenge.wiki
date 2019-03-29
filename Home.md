@@ -1,4 +1,4 @@
-Welcome to the OpenRA Red Alert2 Yuri's Revenge mod wiki!
+# Welcome to the OpenRA Red Alert2 Yuri's Revenge mod project!
 
 ## Environment
 **Windows**  
