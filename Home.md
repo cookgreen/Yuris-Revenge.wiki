@@ -2,8 +2,7 @@
 
 ## Environment
 **Windows**  
-Visual Studio 2015  
-(or MSBuild 2015)  
+Visual Studio 2019   
 
 **Linux**  
 Mono for Linux
