@@ -4,7 +4,7 @@ Note: You had better use the `make.cmd` to install the mod
 
 **Download URL: _https://github.com/OpenRA/OpenRA/releases_**
 
-Fetch the lastest OpenRA Engine Version that defined in `mod.config`, such like `release-20190314`  
+Fetch the lastest OpenRA Engine Version that defined in `mod.config`, such like `playtest-20190825`  
 
 Once you have downloaded the OpenRA Engine, copy the folder to the mod directory and rename the folder to `engine`
 
