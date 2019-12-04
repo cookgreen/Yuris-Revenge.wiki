@@ -42,6 +42,9 @@ Copy all required mixes into your content folder.
 The mixes inside of `Game6.CAB` are `ra2md.mix` and `langmd.mix`. Copy those two into your content folder.  
 For the soundtrack you want `thememd.mix` from your CD.  
 
+## Run
+Run `launch-game.cmd` on Windows or run `launch-game.sh` on Linux/Mac OS  
+
 ## Development Manual
 [Code Snippets](/cookgreen/yr/wiki/Code-Snippets)  
 [Useful Convert](/cookgreen/yr/wiki/Useful-Convert)  
