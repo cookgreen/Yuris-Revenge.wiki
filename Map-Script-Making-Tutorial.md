@@ -60,7 +60,7 @@ end
 You can find full OpenRA Lua API here:  
 https://github.com/OpenRA/OpenRA/wiki/Lua-API  
 
-## Lua Gramma
+## Lua
 ### Assign a value:  
 ```variable = 1```  
 
