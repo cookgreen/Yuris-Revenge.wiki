@@ -55,3 +55,57 @@ Tick = function()
     ......
 end
 ```
+
+## API
+You can find full OpenRA Lua API here:  
+https://github.com/OpenRA/OpenRA/wiki/Lua-API  
+
+## Lua Gramma
+Assign a value:  
+`variable = 1`  
+
+### Condition
+```
+if condition-expression then
+    ....
+end
+```
+
+### Loop
+```
+while condition-expression do
+    .....
+end
+```
+or  
+```
+for x in arr do
+    ....
+end
+```
+or use openra version
+```
+Utils.Do(arr, function(element)
+    ....
+end)
+```
+
+### Comment
+```
+--[[This is a comment]]
+```
+
+### Array
+```
+arr = {"element1", "element2", "element3"}
+```
+
+### Table
+```
+tb = {}
+tb["key"]="value"
+```
+
+### Traversal array or table
+```
+```
