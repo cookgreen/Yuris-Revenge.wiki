@@ -46,6 +46,7 @@ For the soundtrack you want `thememd.mix` from your CD.
 Run `launch-game.cmd` on Windows or run `launch-game.sh` on Linux/Mac OS  
 
 ## Development Manual
+[Map Script Making Tutorial](/cookgreen/yr/wiki/Map-Script-Making-Tutorial)  
 [Code Snippets](/cookgreen/yr/wiki/Code-Snippets)  
 [Useful Convert](/cookgreen/yr/wiki/Useful-Convert)  
 ['How to' series](/cookgreen/yr/wiki/'How-to'-series) 
