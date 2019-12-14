@@ -62,7 +62,9 @@ https://github.com/OpenRA/OpenRA/wiki/Lua-API
 
 ## Lua
 ### Assign a value:  
-```variable = 1```  
+```
+variable = 1
+```  
 
 ### Condition
 ```
