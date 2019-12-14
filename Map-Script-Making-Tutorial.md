@@ -61,7 +61,7 @@ You can find full OpenRA Lua API here:
 https://github.com/OpenRA/OpenRA/wiki/Lua-API  
 
 ## Lua Gramma
-Assign a value:  
+### Assign a value:  
 `variable = 1`  
 
 ### Condition
@@ -106,6 +106,7 @@ tb = {}
 tb["key"]="value"
 ```
 
-### Traversal array or table
+### Acess an element of an array
 ```
+element  = arr[index]
 ```
