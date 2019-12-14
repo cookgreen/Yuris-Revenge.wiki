@@ -40,7 +40,7 @@ end
 ```
 
 When any primary objective failed, `OnPlayerLost` will be triggered, on the opposite, when all primary objectives are completed, `OnPlayerWon` will be triggered  
-You can trigger these two triggers yourself:
+You can hook these two triggers yourself:
 ```
 Trigger.OnPlayerLost = (player, LostFunction)  
 
