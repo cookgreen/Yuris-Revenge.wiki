@@ -106,7 +106,7 @@ tb = {}
 tb["key"]="value"
 ```
 
-### Acess an element of an array
+### Access an element of an array
 ```
 element  = arr[index]
 ```
