@@ -39,7 +39,7 @@ Trigger.OnObjectiveFailed = function(player, function(p, objectiveID))
 end
 ```
 
-When a primary objective failed, `OnPlayerLost` will be triggered, on the opposite, when all primary objectives are completed, `OnPlayerWon` will be triggered
+When any primary objective failed, `OnPlayerLost` will be triggered, on the opposite, when all primary objectives are completed, `OnPlayerWon` will be triggered
 You can trigger these two triggers yourself:
 ```
 Trigger.OnPlayerLost = (player, LostFunction)  
