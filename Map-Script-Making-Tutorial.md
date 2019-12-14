@@ -62,7 +62,7 @@ https://github.com/OpenRA/OpenRA/wiki/Lua-API
 
 ## Lua Gramma
 ### Assign a value:  
-`variable = 1`  
+```variable = 1```  
 
 ### Condition
 ```
@@ -109,4 +109,21 @@ tb["key"]="value"
 ### Access an element of an array
 ```
 element  = arr[index]
+```
+
+### Define a function
+```
+FunctionName = function(Parameters)
+   ....
+end
+```
+
+### Call a function
+```
+FunctionName(Parameters)
+```
+
+### Return
+```
+return
 ```
