@@ -46,3 +46,12 @@ Trigger.OnPlayerLost = (player, LostFunction)
 
 Trigger.OnPlayerWon = (player, WonFunction)  
 ```
+
+## Tick Function
+The tick function in script is a function which will be called by engine when engine update the game, so it means tick function will be called everytime  
+So if you want to do something all the time, such like checking some actor's state, or sending forces over and over again, you can write your function in Tick function
+```
+Tick = function()
+    ......
+end
+```
