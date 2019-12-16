@@ -93,8 +93,15 @@ end)
 ```
 
 ### Comment
+#### Single-line Comment
 ```
 --[[This is a comment]]
+```
+#### Multi-line Comment
+```
+--[[
+These are comments
+--]]
 ```
 
 ### Array
