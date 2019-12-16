@@ -35,7 +35,7 @@ Trigger.OnObjectiveCompleted = function(player, function(p, objectiveID))
 end
 
 Trigger.OnObjectiveFailed = function(player, function(p, objectiveID))
-    --[[ You can use p.GetObjectiveDescription(objectiveID) to get the objective description_ ]]
+    --[[ You can use p.GetObjectiveDescription(objectiveID) to get the objective description ]]
 end
 ```
 
@@ -49,7 +49,8 @@ Trigger.OnPlayerWon = (player, WonFunction)
 
 ## Tick Function
 The tick function in script is a function which will be called by engine when engine update the game, so it means tick function will be called everytime  
-So if you want to do something all the time, such like checking some actor's state, or sending forces over and over again, you can write your function in Tick function
+So if you want to do something all the time, such like checking some actor's state, or sending forces over and over again, you can write your function in Tick function  
+A `tick` function usually like this:  
 ```
 Tick = function()
     ......
