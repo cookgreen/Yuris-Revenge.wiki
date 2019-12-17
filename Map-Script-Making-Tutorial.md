@@ -177,3 +177,52 @@ FunctionName(Parameters)
 ```
 return
 ```
+
+## Map.yaml
+The `map.yaml` file is a very important file in OpenRA Map System, you can define the basic Information of this map like name, author and etc. And you can also define the `Players` and `Actors` in this map.  
+Especially, you can define custom rules in this file, and overwrite the defination in rules file.
+### Basic Information
+The basic information contains all the basic information of a map which includes:  
+`MapFormat` - The Map Yaml File Format, always is `11`  
+`RequiresMod` - The Mod of this map can use  
+`Title` - Map name shown in the map browser  
+`Author` - Map author shown in the map browser  
+`Tileset` - Map used tileset  
+`MapSize` - Map Size  
+`Bounds` - The Map Bounds  
+`Visibility` - Where the map will be shown  
+`Categories` - Map Group, you can write anything you want  
+### Players Defination
+The players are very important, they are the souls of a map, all game play happened between these players, a `player` not mean a `faction`, in fact, two `player` can be one `faction`.
+A player defination usually like this:  
+```
+PlayerReference@Greece:
+	Name: Greece
+	Playable: True
+	AllowBots: False
+	Required: True
+	LockFaction: True
+	Faction: allies
+	LockColor: True
+	Color: ABB7E4
+	LockSpawn: True
+	LockTeam: True
+	Allies: England
+	Enemies: USSR
+```
+`PlayerReference@Greece` - It means we will start Player Defination Block, and its id is `Greece`  
+`Name: Greece` - It means this player's name is `Greece`
+`Playable: True` and `AllowBots: False` - It means this is a human player not a bot
+`Required: True` - It means this slot must be assigned or we can't start game  
+`LockFaction: True` - It means system will lock its faction  
+`Faction: allies` - It means its `faction` is `allies`(which defined in `world.yaml`)  
+`LockColor: True` - It means its color will not change  
+`Color: ABB7E4` - If you set `LockColor` is `True`, you must assign a color  
+`LockSpawn: True` - It means system will lock its spawn  
+`LockTeam: True` - Its team will not change  
+`Allies` - This player will not be attacked by the players defined in this line, for example, its `Allies` is `England`, so this player will not be attacked by the player named `England`  
+`Enemies` - This player will be attacked by the players defined in this line, for example, its Enemies is `USSR`, so this player will be attacked by the player named `USSR`  
+
+### Actors Defination
+### Rules Defination
+### Weapons Defination
