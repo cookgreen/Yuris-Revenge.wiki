@@ -9,7 +9,7 @@ Mono for Linux
 
 ## Build
 #### Automatically Build  
-Run "make.cmd" and type "all" in the terminal
+Run `make.cmd` and type `all` in the terminal
 
 #### Manually Build
 [Manually Build Guide](/cookgreen/yr/wiki/maually-build-guide)  
