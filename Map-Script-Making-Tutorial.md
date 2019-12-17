@@ -85,6 +85,7 @@ if Actor0.IsDead then
 end
 ```
 We can write the actor's id defined in `map.yaml` directly in script file, and access all available properties of this actor.  
+So, you can modify the actor id in `map.yaml` and make it more readable.  
 
 ## Tick Function
 The tick function in script is a function which will be called by engine when engine update the game, so it means tick function will be called everytime  
