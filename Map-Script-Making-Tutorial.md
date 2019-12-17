@@ -269,6 +269,4 @@ return
 ```
   
 ## See Also
-### OpenRA API
-You can find full OpenRA Lua API here:  
-https://github.com/OpenRA/OpenRA/wiki/Lua-API  
+OpenRA Lua API: https://github.com/OpenRA/OpenRA/wiki/Lua-API  
