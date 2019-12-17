@@ -140,7 +140,7 @@ PlayerReference@Greece:
 `LockSpawn: True` - It means system will lock its spawn  
 `LockTeam: True` - Its team will not change  
 `Allies` - This player will not be attacked by the players defined in this line, for example, its `Allies` is `England`, so this player will not be attacked by the player named `England`  
-`Enemies` - This player will be attacked by the players defined in this line, for example, its Enemies is `USSR`, so this player will be attacked by the player named `USSR`  
+`Enemies` - This player will be attacked by the players defined in this line, for example, its `Enemies` is `USSR`, so this player will be attacked by the player named `USSR`  
 
 Once you defined player in `map.yaml`, you can use them in script by the follow code:
 ```
