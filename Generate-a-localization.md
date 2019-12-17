@@ -7,4 +7,9 @@ Such like:
 If you want to make a Turkish version, just run it like this:  
 `OpenRA.Utility.exe yr --export-translation-string turkish`  
 
-A localization file will be generated in your `mod|language/LOCALIZATIONNAME.yaml`
+A localization file will be generated
+
+when you get this file, copy this file to the `YourModPath/languages/`
+  
+and open `mod.yaml`, add a line behind the Languages Node:
+`YourModID|languages/LOCALIZATIONNAME.yaml`  
