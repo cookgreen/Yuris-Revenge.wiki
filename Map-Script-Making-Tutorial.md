@@ -47,6 +47,45 @@ Trigger.OnPlayerLost = (player, LostFunction)
 Trigger.OnPlayerWon = (player, WonFunction)  
 ```
 
+## Reference an actor
+All actor defined in `map.yaml` can be referenced in map script file, for example, we have a `map.yaml` defined like this:  
+```
+MapFormat: 11
+RequiresMod: example
+Title: Placeholder
+Author: BlahBlahBlah
+Tileset: TILESET
+MapSize: 100,200
+Bounds: 2,5,96,188
+Visibility: Lobby
+Categories: Conquest
+Players:
+	PlayerReference@Neutral:
+		Name: Neutral
+		OwnsWorld: True
+		NonCombatant: True
+		Faction: Random
+	PlayerReference@Creeps:
+		Name: Creeps
+		NonCombatant: True
+		Faction: Random
+
+Actors:
+	Actor0: ACTOR_TYPE
+		Location: 95,3
+		Owner: Neutral
+	Actor1: ACTOR_TYPE
+		Location: 114,26
+		Owner: Neutral
+```  
+If we want to reference `Actor0` in script file, such like we want to check its dead or not:  
+```
+if Actor0.IsDead then
+    .....
+end
+```
+We can write the actor's id defined in `map.yaml` directly in script file, and access all available properties of this actor.  
+
 ## Tick Function
 The tick function in script is a function which will be called by engine when engine update the game, so it means tick function will be called everytime  
 So if you want to do something all the time, such like checking some actor's state, or sending forces over and over again, you can write your function in Tick function  
