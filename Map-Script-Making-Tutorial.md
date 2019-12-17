@@ -187,10 +187,6 @@ Weapons: map-weapons.yaml
 ```
 It will find the map-weapons.yaml in the same directory with `map.yaml` 
 
-## OpenRA API
-You can find full OpenRA Lua API here:  
-https://github.com/OpenRA/OpenRA/wiki/Lua-API  
-
 ## Lua
 ### Assign a value:  
 ```
@@ -266,3 +262,9 @@ FunctionName(Parameters)
 ### Return
 ```
 return
+```
+  
+## See Also
+### OpenRA API
+You can find full OpenRA Lua API here:  
+https://github.com/OpenRA/OpenRA/wiki/Lua-API  
