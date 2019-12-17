@@ -1,4 +1,4 @@
-# Welcome to the OpenRA Red Alert2 Yuri's Revenge mod project!
+# Welcome to the OpenRA Yuri's Revenge Wiki!
 
 ## Environment
 **Windows**  
@@ -8,11 +8,14 @@ Visual Studio 2019
 Mono for Linux
 
 ## Build
-### Automatically Build  
+#### Automatically Build  
 Run "make.cmd" and type "all" in the terminal
 
-### Manually Build
+#### Manually Build
 [Manually Build Guide](/cookgreen/yr/wiki/maually-build-guide)  
+
+## Install the content
+See [Install the content](/cookgreen/yr/wiki/Install-the-content)  
 
 ## Run
 Run `launch-game.cmd` on Windows or run `launch-game.sh` on Linux/Mac OS  
@@ -20,15 +23,12 @@ Run `launch-game.cmd` on Windows or run `launch-game.sh` on Linux/Mac OS
 ## Generate a localizated mod
 Run `Utility.cmd` and type `--import-translation-strings`, paramters are `LOCALIZATIONNAME` and `NEWMODID`  
    
-`LOCALIZATIONNAME` is the translation localization name, if this localization don't exist, you need to generate a localization firstly  
+`LOCALIZATIONNAME` is the translation localization name, if this localization don't exist, you need to [generate a localization](/cookgreen/yr/wiki/generate-a-localization) firstly  
 `NEWMODID` is the id which mod contains the localizated strings  
   
 **The Chinese version has already been supported, run** `generate-yrsc-mod.cmd` **to generate a chinese version mod**  
   
 If you meet any issues when use this feature, please post an issue, all issue related to this feature will be labeled by `Localization`  
-
-## Install the content
-[Install the content](/cookgreen/yr/wiki/Install-the-content)  
 
 ## Development Manual
 [Map Script Making Tutorial](/cookgreen/yr/wiki/Map-Script-Making-Tutorial)  
