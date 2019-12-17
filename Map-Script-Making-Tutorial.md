@@ -109,7 +109,11 @@ The basic information contains all the basic information of a map which includes
 `Tileset` - Map used tileset  
 `MapSize` - Map Size  
 `Bounds` - The Map Bounds  
-`Visibility` - Where the map will be shown  
+`Visibility` - Where the map will be shown, three possible values: `Lobby`, `Shellmap` and `MissionSelector`  
+* `Lobby` - The map will be shown in map browser  
+* `Shellmap` - The map will be used as a start map  
+* `MissionSelector` - The map will be shown in mission list  
+
 `Categories` - Map Group, you can write anything you want  
 ### Players Defination
 The players are very important, they are the souls of a map, all game play happened between these players, a `player` not mean a `faction`, in fact, two `player` can be one `faction`.
