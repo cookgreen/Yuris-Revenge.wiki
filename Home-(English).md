@@ -35,3 +35,9 @@ If you meet any issues when use this feature, please post an issue, all issue re
 [Code Snippets](/cookgreen/yr/wiki/Code-Snippets)  
 [Useful Convert](/cookgreen/yr/wiki/Useful-Convert)  
 ['How to' series](/cookgreen/yr/wiki/'How-to'-series) 
+
+## Issues
+If you meet any problem when use this wiki, or think something is wiki is not correct, you can post an issue, all issues related to this will be labeled with `wiki`  
+
+## See Also
+OpenRA Wiki: https://github.com/OpenRA/OpenRA/wiki
