@@ -32,7 +32,6 @@ If you meet any issues when use this feature, please post an issue, all issue re
 
 ## Development Manual
 [Map Script Making Tutorial](/cookgreen/yr/wiki/Map-Script-Making-Tutorial)  
-[Code Snippets](/cookgreen/yr/wiki/Code-Snippets)  
 [Useful Convert](/cookgreen/yr/wiki/Useful-Convert)  
 ['How to' series](/cookgreen/yr/wiki/'How-to'-series) 
 
