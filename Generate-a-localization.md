@@ -1,15 +1,10 @@
-You must have the `OpenRA.Utility.exe` to run this feature  
-  
-When you want to generate a localization manually, you need to run the `OpenRA.Utility.exe yr --export-translation-string`, the parameter for this command is `LOCALIZATIONNAME`  
-Such like:  
-`OpenRA.Utility.exe yr --export-translation-string chinese` for making a `chinese` localization  
-  
-If you want to make a Turkish version, just run it like this:  
-`OpenRA.Utility.exe yr --export-translation-string turkish`  
+Go to your mod's `languages` folder and find `chinese.yaml`  
 
-A localization file will be generated
+Copy `chinese.yaml` and paste a new file, such like `turkish.yaml`
 
-when you get this file, copy this file to the `YourModPath/languages/`
+Translation all strings in this file and save  
   
-and open `mod.yaml`, add a line behind the Languages Node:
-`YourModID|languages/LOCALIZATIONNAME.yaml`  
+and open `mod.yaml`, add a line behind the `Languages:` Node:  
+```
+YourModID|languages/LOCALIZATIONNAME.yaml
+```  
