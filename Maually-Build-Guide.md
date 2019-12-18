@@ -16,7 +16,7 @@ Open `OpenRA.Mods.YR.sln` and complie it
 
 ## Install the content
 
-Check [Wiki](Home) the `Install Content` section  
+Check [Wiki](Install-the-content) page  
 
 ## Run
 
