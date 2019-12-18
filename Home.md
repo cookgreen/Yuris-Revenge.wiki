@@ -1,2 +1,2 @@
-[English](/cookgreen/yr/wiki/Home-English)  
-[简体中文](/cookgreen/yr/wiki/Home-ZH)  
+[简体中文](/cookgreen/yr/wiki/Home-(Chinese))  
+[English](/cookgreen/yr/wiki/Home-(English))  
