@@ -20,7 +20,13 @@ See [Install the content](/cookgreen/yr/wiki/Install-the-content)
 ## Run
 Run `launch-game.cmd` on Windows or run `launch-game.sh` on Linux/Mac OS  
 
-## Generate a localizated mod
+## Muti-Language Support
+There are two methods in mod you can switch language, one is switching language in setting window; another is generate a new mod which has been localized  
+
+### Swicth language in setting window
+Open `Setting` window and select a language you wish to use  
+
+### Generate a localizated mod
 Run `Utility.cmd` and type `--import-translation-strings`, paramters are `LOCALIZATIONNAME` and `NEWMODID`  
    
 `LOCALIZATIONNAME` is the translation localization name, if this localization don't exist, you need to [generate a localization](/cookgreen/yr/wiki/generate-a-localization) firstly  
