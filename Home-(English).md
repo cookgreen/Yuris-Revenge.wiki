@@ -34,7 +34,8 @@ Run `Utility.cmd` and type `--import-translation-strings`, paramters are `LOCALI
 `NEWMODID` is the id which mod contains the localizated strings  
   
 **The Chinese version has already been supported, run** `generate-yrsc-mod.cmd` **to generate a chinese version mod**  
-![](https://media.moddb.com/images/members/4/3399/3398047/3.PNG)
+![](https://media.moddb.com/images/members/4/3399/3398047/3.PNG)  
+  
 If you meet any issues when use this feature, please post an issue, all issue related to this feature will be labeled by `Localization`  
 
 ## Development Manual
