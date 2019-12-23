@@ -25,6 +25,7 @@ There are two methods in mod you can switch language, one is switching language 
 
 ### Swicth language in setting window
 Open `Setting` window and select a language you wish to use  
+![](https://media.moddb.com/cache/images/members/4/3399/3398047/thumb_620x2000/2.PNG)
 
 ### Generate a localizated mod
 Run `Utility.cmd` and type `--import-translation-strings`, paramters are `LOCALIZATIONNAME` and `NEWMODID`  
