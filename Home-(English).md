@@ -5,7 +5,8 @@
 Visual Studio 2019   
 
 **Linux**  
-Mono for Linux
+Mono for Linux  
+Dot Net SDK  
 
 ## Build
 #### Automatically Build  
