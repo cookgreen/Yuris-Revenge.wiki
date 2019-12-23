@@ -6,7 +6,7 @@ Visual Studio 2019
 
 **Linux**  
 Mono for Linux  
-Dot Net SDK  
+Dot Net SDK(https://aka.ms/dotnet-download)  
 
 ## Build
 #### Automatically Build  
