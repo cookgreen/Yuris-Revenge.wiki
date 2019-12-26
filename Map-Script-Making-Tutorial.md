@@ -107,7 +107,7 @@ allieUints = {"apc", "mig", "ifv"}
 ```
 So if we want to use spawn these actors, just write the code like this:  
 ```
-local units = Reinforcements.Reinforce(allies, allieUints , { entryCell }, interval)
+local units = Reinforcements.Reinforce(allies, allieUints , { entryCell }, 20)
 ```
 ### Second way
 You can use `Actor.Create` if you just want to spawn one, and don't want to make it move  
