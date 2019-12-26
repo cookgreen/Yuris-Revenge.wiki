@@ -6,6 +6,7 @@ WorldLoaded = function()
     .....
 end
 ```
+  
 ## Create a objective
 The objectives in game are some goals need player to finish, some objectives which fail will not effect the game play, but some objectives which fail will cause game over, if you want to create a objective, you can use the following code:
 ```
@@ -46,7 +47,7 @@ Trigger.OnPlayerLost = (player, LostFunction)
 
 Trigger.OnPlayerWon = (player, WonFunction)  
 ```
-
+  
 ## Reference an actor
 All actor defined in `map.yaml` can be referenced in map script file, for example, we have a `map.yaml` defined like this:  
 ```
@@ -86,7 +87,7 @@ end
 ```
 We can write the actor's id defined in `map.yaml` directly in script file, and access all available properties of this actor.  
 So, you can modify the actor id in `map.yaml` and make it more readable.  
-
+  
 ## Create an actor
 There are two ways to create an actor, one is that use `Reinforcements.Reforce` function to create an actor(or actors), another one is that use `Actor.Create` function to create
 ### First way
@@ -120,6 +121,16 @@ Example:
 player = Player.GetPlayer("player")  
 Actor.Create("apc", true, { Location = spawnPoint1.Location, Facing = Facing.NorthEast, Owner = player })  
 ```
+  
+## Money  
+The money in game is very important thing, especially in some maps, whether a game is easy or difficult depends on the start money.  
+We can easily give player money in script file, just do like the following:  
+```
+player = Player.GetPlayer("player")  
+player.Cash = 1000000
+```
+So, our player will have `1000000` in this game  
+  
 ## Tick Function
 The tick function in script is a function which will be called by engine when engine update the game, so it means tick function will be called everytime  
 So if you want to do something all the time, such like checking some actor's state, or sending forces over and over again, you can write your function in Tick function  
