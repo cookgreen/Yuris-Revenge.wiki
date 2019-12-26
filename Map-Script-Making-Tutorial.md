@@ -87,6 +87,39 @@ end
 We can write the actor's id defined in `map.yaml` directly in script file, and access all available properties of this actor.  
 So, you can modify the actor id in `map.yaml` and make it more readable.  
 
+## Create an actor
+There are two ways to create an actor, one is that use `Reinforcements.Reforce` function to create an actor(or actors), another one is that use `Actor.Create` function to create
+### First way
+`Reinforcements.Reforce` function receive five parameters:  
+* Owner, the owner will own this/these actors  
+* actor array - an array contains the actor type name which you want to create  
+* path array - an array contains the path coordination which actor will follow, first is spawn position, the last is the destination position
+* interval - when will spawn next actor?  
+* actionFunc - if this parameter is given, it will execute when an actor reach the destination  
+  
+Example:  
+We have an actor arry defined like this:  
+```
+allies = Player.GetPlayer("Allies")  
+allieUints = {"apc", "mig", "ifv"}  
+--[[entryCell defined in map.yaml]]  
+```
+So if we want to use spawn these actors, just write the code like this:  
+```
+local units = Reinforcements.Reinforce(allies, allieUints , { entryCell }, interval)
+```
+### Second way
+You can use `Actor.Create` if you just want to spawn one, and don't want to make it move  
+The `Actor.Create` receive three parameters:
+* Type - The actor type name will be spawned  
+* AddToWorld - Will this actor be added to world?  
+* initTable - Some init parameters such like `Location` or `Facing`  
+  
+Example:  
+```
+player = Player.GetPlayer("player")  
+Actor.Create("apc", true, { Location = spawnPoint1.Location, Facing = Facing.NorthEast, Owner = player })  
+```
 ## Tick Function
 The tick function in script is a function which will be called by engine when engine update the game, so it means tick function will be called everytime  
 So if you want to do something all the time, such like checking some actor's state, or sending forces over and over again, you can write your function in Tick function  
