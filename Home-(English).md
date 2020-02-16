@@ -8,6 +8,11 @@ Visual Studio 2019
 Mono for Linux  
 Dot Net SDK(https://aka.ms/dotnet-download)  
 
+**Mac OS**  
+Mono for MacOS  
+Apple developer tools  
+Dot Net SDK for MacOS  
+
 ## Build
 #### Automatically Build  
 Run `make.cmd` and type `all` in the terminal
