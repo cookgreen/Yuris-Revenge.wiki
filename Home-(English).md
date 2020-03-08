@@ -1,4 +1,5 @@
 # Welcome to the OpenRA Yuri's Revenge Wiki!
+This mod aim to re-create Red Alert 2 Yuri's Revenge with OpenRA Engine.
 
 ## Environment
 **Windows**  
