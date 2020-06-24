@@ -1,0 +1,1 @@
+[OpenRA Yuri's Revenge Discord](https://discord.gg/NA8cfcF)
