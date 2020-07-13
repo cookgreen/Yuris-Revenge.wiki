@@ -1,1 +1,1 @@
-[OpenRA Yuri's Revenge Thread](https://forum.openra.net/viewtopic.php?t=20776) - [OpenRA Yuri's Revenge Discord](https://discord.gg/NA8cfcF)
+[OpenRA Yuri's Revenge Thread](https://forum.openra.net/viewtopic.php?t=20776) —— [OpenRA Yuri's Revenge Discord](https://discord.gg/NA8cfcF)
